@@ -1,0 +1,25 @@
+{
+  "name": "Tore Løkke A/s",
+  "short_name": "Tore Løkke",
+  "description": "Tore Løkke A/s tar på seg grunnarbeid i Revsnes og omegn, for private og bedrifter. Fortell oss hva du skal gjøre, så tar vi en prat.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c98a12",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
